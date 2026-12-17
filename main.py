@@ -93,7 +93,7 @@ def solve_one(n, givens, pairs):
     degree = [len(succ[i]) + len(pred[i]) for i in range(cells)]
 
     def propagate(dom, stack):
-        in_stack = [False] * cells
+        in_stack = bytearray(cells)
         for x in stack:
             in_stack[x] = True
         while True:
